@@ -1,0 +1,106 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Playfair;src:url(../../fonts/playfair-display-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:Playfair;src:url(../../fonts/playfair-display-latin-800-italic.woff2);font-weight:800;font-style:italic}
+@font-face{font-family:Playfair;src:url(../../fonts/playfair-display-latin-600-italic.woff2);font-weight:600;font-style:italic}
+@font-face{font-family:Inter;src:url(../../fonts/inter-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Inter;src:url(../../fonts/inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Inter;src:url(../../fonts/inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:Pen;src:url(../../fonts/nothing-you-could-do-latin-400-normal.woff2)}
+@font-face{font-family:Sig;src:url(../../fonts/la-belle-aurore-latin-400-normal.woff2)}
+:root{--ink:#0d0d0f;--char:#17171b;--ivory:#f5efe4;--gold:#c9a96e;--gold2:#e6cf9f;--mute:#8d8a84;--blue:#2b2a7a}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#555}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;margin-bottom:20px}
+.dark{background:radial-gradient(circle at 85% 0%,#2a2620 0,rgba(42,38,32,0) 45%),radial-gradient(circle at 0% 100%,#1d1b18 0,rgba(29,27,24,0) 40%),var(--ink);color:var(--ivory)}
+.light{background:var(--ivory);color:var(--ink)}
+.grain:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='.85' numOctaves='3'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.top{position:absolute;left:84px;right:84px;top:70px;display:flex;justify-content:space-between;align-items:center;font:700 22px Inter;letter-spacing:6px}
+.dark .top{color:var(--gold)}.light .top{color:#8a6d3b}
+.top .c{border:1.5px solid currentColor;border-radius:30px;padding:8px 20px;letter-spacing:3px}
+.rule{position:absolute;left:84px;right:84px;top:128px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(201,169,110,0))}
+.arrow{position:absolute;right:84px;bottom:70px;font:500 24px Inter;letter-spacing:5px;color:var(--gold)}
+.light .arrow{color:#8a6d3b}
+.foot{position:absolute;left:84px;bottom:70px;font:500 20px Inter;letter-spacing:4px;color:var(--mute)}
+h1{font:800 124px/1.0 Playfair;letter-spacing:-2px}
+h1 em{font-style:italic;color:var(--gold)}
+.light h1 em{color:#9a7a41}
+.pen{font-family:Pen;filter:url(#ink)}
+.pen .ch{display:inline-block;white-space:pre}
+.gl{background:linear-gradient(178deg,transparent 52%,rgba(201,169,110,.45) 54%,rgba(201,169,110,.5) 86%,transparent 88%);padding:0 8px}
+.num{font:600 italic 220px/1 Playfair;color:var(--gold);opacity:.9}
+.lbl{font:700 22px Inter;letter-spacing:5px;text-transform:uppercase}
+.card{border-radius:6px;padding:40px 44px}
+.punch{font:600 italic 54px/1.2 Playfair}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/><feGaussianBlur stdDeviation="0.3"/></filter></svg>
+
+<!-- 1 HOOK: editorial on black -->
+<div class="slide dark grain" id="s1"><div class="top"><div>DR. AZKA</div><div class="c">01 / 06</div></div><div class="rule"></div>
+ <div style="position:absolute;left:84px;right:84px;top:250px">
+  <h1 style="font-size:138px">Your clinic<br>isn't short<br>on patients.<br><em>It's leaking<br>them.</em></h1>
+  <div class="pen" style="margin-top:70px;font-size:50px;color:var(--gold2);transform:rotate(-2deg)">5 places it happens, every week →</div>
+ </div>
+ <div class="foot">DOCTOR PERSONAL BRANDING · CLINIC GROWTH</div></div>
+
+<!-- 2 LEAK 1: ivory body -->
+<div class="slide light grain" id="s2"><div class="top"><div>DR. AZKA</div><div class="c">02 / 06</div></div><div class="rule"></div>
+ <div style="position:absolute;left:84px;right:84px;top:200px">
+  <div class="num">01</div>
+  <h1 style="font-size:96px;margin-top:10px">A 9 PM DM.<br>A <em>next-morning</em> reply.</h1>
+  <div class="card" style="background:var(--ink);color:var(--ivory);margin-top:56px">
+   <div class="lbl" style="color:var(--gold)">The fix</div>
+   <div style="font:500 42px/1.4 Inter;margin-top:14px">An instant first reply at night. Your team takes over in the morning.</div>
+  </div>
+  <div class="punch" style="margin-top:56px">By morning, they might change their mind, or book somewhere else.</div>
+ </div><div class="arrow">SWIPE →</div></div>
+
+<!-- 3 Rx pad on black -->
+<div class="slide dark grain" id="s3"><div class="top"><div>DR. AZKA</div><div class="c">03 / 06</div></div><div class="rule"></div>
+ <div style="position:absolute;left:110px;top:200px;width:860px;height:1000px;background:var(--ivory);border-radius:4px;transform:rotate(-1.4deg);box-shadow:0 50px 90px rgba(0,0,0,.6);padding:60px 66px;color:var(--ink);
+  background-image:repeating-linear-gradient(var(--ivory) 0 79px,#e5dccb 79px 80px);background-position:0 330px">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;background:var(--ivory)"><div><div style="font:800 52px Playfair">Dr. Azka</div><div style="font:700 17px Inter;letter-spacing:4px;color:#8a6d3b;margin-top:6px">DOCTOR PERSONAL BRANDING · CLINIC GROWTH</div></div>
+   <div style="font:600 italic 110px/0.8 Playfair;color:#9a7a41">℞</div></div>
+  <div style="height:2px;background:var(--ink);margin:26px 0 30px"></div>
+  <div class="lbl" style="color:#8a6d3b">Leak 02 · Diagnosis</div>
+  <div class="pen" style="font-size:54px;line-height:80px;color:#1f2a6b;margin-top:22px">Someone asks the price.<br>You send <span class="gl">only the price.</span></div>
+  <div class="lbl" style="color:#8a6d3b;margin-top:54px">Prescription</div>
+  <div class="pen" style="font-size:48px;line-height:80px;color:#1f2a6b;margin-top:6px">1. A price range<br>2. One question<br>3. Two appointment times</div>
+  <div style="position:absolute;right:70px;bottom:20px;font:400 66px Sig;color:#1f2a6b;transform:rotate(-5deg)">Dr. Azka</div>
+ </div><div class="arrow">SWIPE →</div></div>
+
+<!-- 4 opinion card on ivory -->
+<div class="slide light grain" id="s4"><div class="top"><div>DR. AZKA</div><div class="c">04 / 06</div></div><div class="rule"></div>
+ <div style="position:absolute;left:84px;right:84px;top:300px">
+  <div style="display:flex;align-items:center;gap:26px"><div style="width:128px;height:128px;border-radius:50%;background:var(--ink);border:3px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);font:800 46px Playfair">DA</div>
+   <div><div style="font:800 44px Inter;display:flex;align-items:center;gap:12px">Dr. Azka <span style="width:34px;height:34px;border-radius:50%;background:var(--gold);display:inline-flex;align-items:center;justify-content:center;color:var(--ink);font:800 20px Inter">✓</span></div><div style="font:500 30px Inter;color:var(--mute);margin-top:4px">@your.handle</div></div></div>
+  <div style="margin-top:70px;font:500 76px/1.28 Inter;letter-spacing:-1px">"I'll think about it"<br>isn't a no.<br><span style="font:800 76px/1.28 Inter;background:linear-gradient(transparent 60%,rgba(201,169,110,.5) 60%)">It's a not yet.</span></div>
+  <div style="margin-top:60px;font:500 42px/1.5 Inter;color:#55524c">Follow up on day 3, 7 and 21.<br>Then stop.</div>
+ </div><div class="arrow">SWIPE →</div></div>
+
+<!-- 5 score: list on black -->
+<div class="slide dark grain" id="s5"><div class="top"><div>DR. AZKA</div><div class="c">05 / 06</div></div><div class="rule"></div>
+ <div style="position:absolute;left:84px;right:84px;top:200px">
+  <h1 style="font-size:104px">Score your<br><em>clinic.</em></h1>
+  <div style="font:500 34px Inter;color:var(--mute);margin-top:20px">1 point for every system you have.</div>
+  <div id="list" style="margin-top:44px"></div>
+  <div class="pen" style="font-size:48px;color:var(--gold2);margin-top:40px;transform:rotate(-1.5deg)">0–2? You're paying for leads you lose.</div>
+ </div><div class="arrow">SWIPE →</div></div>
+
+<!-- 6 CTA: gold -->
+<div class="slide grain" id="s6" style="background:linear-gradient(160deg,#d8bd86,#b8955a);color:var(--ink)"><div class="top" style="color:var(--ink)"><div>DR. AZKA</div><div class="c">06 / 06</div></div>
+ <div style="position:absolute;left:84px;right:84px;top:240px">
+  <h1 style="font-size:116px">Content gets you<br>the opportunity.</h1>
+  <h1 style="font-size:116px;font-style:italic;margin-top:20px;color:#3a2c12">Your systems<br>decide what<br>happens to it.</h1>
+  <div style="margin-top:80px;background:var(--ink);color:var(--ivory);border-radius:6px;padding:44px 48px">
+   <div style="font:800 46px/1.25 Inter">I'll test your clinic the way a patient would.</div>
+   <div style="font:500 32px/1.45 Inter;color:var(--gold2);margin-top:16px">A 9 PM DM, a price question, a missed call. Complimentary for 5 clinics this month.</div>
+   <div style="font:800 30px Inter;letter-spacing:4px;color:var(--gold);margin-top:26px">DM ME "AUDIT" →</div>
+  </div>
+ </div></div>
+
+<script>
+const L=[['Missed call → text back in 60 seconds'],['9 PM DM → instant first reply'],['Price DM → range, question, two times'],['"I\'ll think about it" → day 3, 7, 21'],['Treated once → rebooking reminder']];
+document.getElementById('list').innerHTML=L.map((x,i)=>`<div style="display:flex;align-items:center;gap:28px;padding:22px 0;border-top:1px solid rgba(201,169,110,.35)"><div style="font:600 italic 52px Playfair;color:#c9a96e;width:70px">0${i+1}</div><div style="font:500 36px Inter;color:#f5efe4;flex:1">${x[0]}</div><div style="width:44px;height:44px;border:2px solid #c9a96e;border-radius:6px"></div></div>`).join('');
+let seed=7;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647-.5};
+function walk(n){[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w||/^\s+$/.test(w)){f.appendChild(document.createTextNode(w));return}const wd=document.createElement('span');wd.style.whiteSpace='nowrap';[...w].forEach(ch=>{const sp=document.createElement('span');sp.className='ch';sp.textContent=ch;sp.style.transform=`translateY(${r()*3}px) rotate(${r()*3}deg)`;sp.style.opacity=(0.85+Math.abs(r())*0.3).toFixed(2);wd.appendChild(sp)});f.appendChild(wd)});c.replaceWith(f)}else if(c.nodeType===1)walk(c)})}
+document.querySelectorAll('.pen').forEach(walk);
+</script></body></html>

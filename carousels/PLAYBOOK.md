@@ -108,3 +108,5 @@ Mix the three formats across the 10 daily posts:
 - **Editorial + photo arch** — big ideas, frameworks, lists, personal-brand posts.
 Body slides: clean violet/white, one idea + one punch line, pen-handwriting notes for emphasis.
 Pending from Dr. Azka: agency name, photo, Instagram handle, final tagline.
+
+**Palette decision (6 Dec 2026):** stay with violet + white (section 8). Tested and rejected: Noir & Champagne (looked AI-generated/cheap) and flat alternatives (aubergine, ink & tomato, bottle green). Keep designs flat: no gold, no glow, no grain.

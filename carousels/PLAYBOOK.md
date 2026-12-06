@@ -110,3 +110,21 @@ Body slides: clean violet/white, one idea + one punch line, pen-handwriting note
 Pending from Dr. Azka: agency name, photo, Instagram handle, final tagline.
 
 **Palette decision (6 Dec 2026):** stay with violet + white (section 8). Tested and rejected: Noir & Champagne (looked AI-generated/cheap) and flat alternatives (aubergine, ink & tomato, bottle green). Keep designs flat: no gold, no glow, no grain.
+
+## 9. Daily format (FINAL, 6 Dec 2026): 5 posts/day
+- **1 single-quote post** (one slide, opinion card style).
+- **4 carousels**, each built on one of the 5 frameworks below (rotate so all 5 appear every ~1.5 days):
+  1. **Doctor Diagnosis** — "[Specialty], [behaviour] isn't creating [outcome]." Name the doctor + the pain on slide 1.
+  2. **Patient Translation** — medical topic → patient problem → fear → useful explanation → next step.
+  3. **Known Doctor / Known Clinic** — expertise ≠ preference; name association; positioning.
+  4. **Numbered System** — named test/checklist/steps; easy to save and self-score.
+  5. **Patient Pathway Leak** — where enquiries, bookings, follow-ups, attendance, reviews, returns are lost.
+- Carousel spine: Direct doctor problem → uncomfortable reframe → patient consequence → named solution → outcome → CTA.
+- Address a specialty on slide 1 where possible (cosmetic dentists, dermatologists, aesthetic physicians, hair-transplant doctors, clinic owners).
+- One named lead asset + one keyword on every post (name TBC with Dr. Azka).
+
+### Anti-cliché rules (Dr. Azka, non-negotiable)
+Never write generic AI/agency lines, e.g. "AI can replace your receptionist", "grow your clinic with AI", "scale on autopilot",
+"10x your bookings", "unlock growth", "game-changer", "in today's digital world". Never lead with "AI" — lead with the clinic moment.
+Every line must sound like something a doctor would say in a consultation or a clinic owner would say in a team meeting:
+specific scene, specific patient, specific number of days/hours, specific words a patient types.

@@ -131,3 +131,4 @@ specific scene, specific patient, specific number of days/hours, specific words 
 
 **Update 7 Dec 2026:** 5 carousels/day (+ the daily quote, if Dr. Azka confirms). Only about half the carousels name the doctor/specialty on slide 1 (e.g. 2–3 of 5); the rest open on a scene, number or uncomfortable truth.
 Every script from the 300-idea sheet gets: a curiosity hook on slide 1 (reason to read to the end), value in every line, one named fix, and a strong CTA.
+**Rule (7 Dec):** never open with "Clinic owners," — address doctors/specialties ("Doctors,", "Dermatologists,", "Cosmetic dentists,"...) or no one. Daily volume (5 vs 10 carousels, 1–2 quotes) to be decided later by Dr. Azka.

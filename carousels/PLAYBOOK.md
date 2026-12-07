@@ -128,3 +128,6 @@ Never write generic AI/agency lines, e.g. "AI can replace your receptionist", "g
 "10x your bookings", "unlock growth", "game-changer", "in today's digital world". Never lead with "AI" — lead with the clinic moment.
 Every line must sound like something a doctor would say in a consultation or a clinic owner would say in a team meeting:
 specific scene, specific patient, specific number of days/hours, specific words a patient types.
+
+**Update 7 Dec 2026:** 5 carousels/day (+ the daily quote, if Dr. Azka confirms). Only about half the carousels name the doctor/specialty on slide 1 (e.g. 2–3 of 5); the rest open on a scene, number or uncomfortable truth.
+Every script from the 300-idea sheet gets: a curiosity hook on slide 1 (reason to read to the end), value in every line, one named fix, and a strong CTA.

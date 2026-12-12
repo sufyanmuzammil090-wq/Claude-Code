@@ -198,3 +198,30 @@ _Caption:_ Clarity and follow-up turn international enquiries into trusted patie
 5. Show your face. Share your thinking. Let them know you before they meet you.
 6. Would you hire a faceless agency? Yes or no.
 _Caption:_ I asked doctors this question. Their answer is the case for your personal brand.
+
+**323 · NS · Doctors · MOFU** _(reel: rating AI in clinic operations)_
+1. I rated 8 ways clinics use AI. Some save hours. Some should never be automated.
+2. ✅ Use: missed-call text-backs, after-hours first replies, reminders and confirmations.
+3. ✅ Use: waitlist alerts, rebooking reminders, review requests to every patient.
+4. ❌ Never: diagnosing in DMs, replying to complaints, handling emotional or sensitive conversations.
+5. Rule: automate the repetitive, protect the human. Every system needs a clear handoff to a person.
+6. Which one surprised you most?
+_Caption:_ AI should give your team time back for patients, not replace judgment.
+
+**324 · NS · Doctors · MOFU** _(reel: rating content formats)_
+1. I rated 7 content formats for doctors, from "skip" to "post weekly".
+2. Skip: trending dances, stock-photo quotes, unedited AI scripts.
+3. Sometimes: before-and-afters (only with context and consent), reaction videos.
+4. Weekly: patient-question answers, "what I'd never do" opinions, raw behind-the-scenes.
+5. The formats that win show your face, your thinking and your real day.
+6. Which format do you post most right now?
+_Caption:_ Not every format deserves your filming time. Rate yours.
+
+**325 · NS · Dermatologists · MOFU** _(reel: building a dermatologist profile from scratch, 2027)_
+1. If I built a dermatologist's Instagram from zero for 2027, this is exactly what I'd do.
+2. Week 1: position. "Adult acne & pigmentation · Dubai." Bio, 3 pins, a "Start here" highlight.
+3. Week 2: film 10 answers to real patient questions in one hour. Raw, face to camera.
+4. Week 3: add a perspective series: "What I'd never prescribe", "Myths I correct daily".
+5. Week 4: connect content to booking: a clear next step, fast DM replies, follow-ups.
+6. Which week would you be stuck on? 1–4.
+_Caption:_ Positioning, patient questions, perspective, then systems. In that order.

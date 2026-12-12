@@ -1,4 +1,4 @@
-# December 2026 Reel Plan — Dr. Azka (24 reels, 3/day)
+# December 2026 Reel Plan — Dr. Azka (27 reels, 3/day)
 Companion carousels: `scripts/11-reel-companions.md` (301–322). Post each companion on its reel's day.
 
 | # | Reel | Companion |
@@ -27,5 +27,8 @@ Companion carousels: `scripts/11-reel-companions.md` (301–322). Post each comp
 | 22 | Medical tourism in Dubai | 321 |
 | 23 | (one more, TBC) | — |
 | 24 | If I hid behind my agency, would you hire me? (personal brand) | 322 |
+| 25 | Rating AI in clinic operations: use vs never use | 323 |
+| 26 | Rating content formats for doctors | 324 |
+| 27 | Building a dermatologist profile from scratch / what works in 2027 | 325 |
 
 Carousel volume: target 10/day for 30 days (min 6/day).

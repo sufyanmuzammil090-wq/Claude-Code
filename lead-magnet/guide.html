@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Mind-Body Awareness Guide: Understanding Your Stress Patterns</title>
+<style>
+@font-face{font-family:"Cormorant";font-weight:500;font-style:normal;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Cormorant";font-weight:600;font-style:normal;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant";font-weight:600;font-style:italic;src:url(fonts/cormorant-garamond-latin-600-italic.woff2) format("woff2")}
+@page{size:A4;margin:0}
+:root{
+  --ink:#1f2a2e;      /* deep slate */
+  --ink2:#4a575b;
+  --sand:#f6f1e9;     /* page */
+  --sand2:#ece3d5;
+  --sage:#6f8a78;     /* calm accent */
+  --sage-l:#dfe7df;
+  --clay:#b5765a;     /* warm accent */
+  --clay-l:#f1e0d6;
+  --line:#d8cdbd;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Inter,"DejaVu Sans",sans-serif;color:var(--ink);background:#999;font-size:10pt;line-height:1.55}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:var(--sand);padding:22mm 20mm 20mm;page-break-after:always;margin:0 auto 10mm}
+.page:last-child{page-break-after:auto}
+@media print{body{background:none}.page{margin:0}}
+
+/* running elements */
+.run{position:absolute;left:20mm;right:20mm;bottom:11mm;display:flex;justify-content:space-between;font-size:7.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.run b{font-weight:600;color:var(--sage)}
+
+/* type */
+.eyebrow{font-size:8pt;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--sage)}
+h1,h2,h3{font-family:"Cormorant",serif;font-weight:600;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:34pt;margin:3mm 0 5mm}
+h2 em,h1 em{font-style:italic;font-weight:500;color:var(--clay)}
+h3{font-size:16pt;margin:0 0 2mm}
+p{margin:0 0 3mm}
+.lead{font-size:11.5pt;line-height:1.6;color:var(--ink2);max-width:150mm}
+.small{font-size:8.5pt;color:var(--ink2)}
+strong{font-weight:600}
+.quote{font-family:"Cormorant",serif;font-style:italic;font-size:19pt;line-height:1.25;color:var(--ink);border-left:2.5pt solid var(--clay);padding:1mm 0 1mm 6mm;margin:6mm 0}
+
+/* blocks */
+.card{background:#fff;border-radius:4mm;padding:6mm 7mm;box-shadow:0 .6mm 2mm rgba(31,42,46,.06)}
+.card.sage{background:var(--sage-l);box-shadow:none}
+.card.clay{background:var(--clay-l);box-shadow:none}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+.num{font-family:"Cormorant",serif;font-weight:600;font-size:26pt;line-height:1;color:var(--clay)}
+ul.clean{list-style:none}
+ul.clean li{padding-left:5mm;position:relative;margin-bottom:1.6mm}
+ul.clean li:before{content:"";position:absolute;left:0;top:2.1mm;width:1.8mm;height:1.8mm;border-radius:50%;background:var(--sage)}
+.note{font-size:8pt;color:var(--ink2);border-top:.3mm solid var(--line);padding-top:3mm;margin-top:5mm}
+
+/* write-in lines */
+.lines div{border-bottom:.3mm solid var(--line);height:8.5mm}
+
+/* tables */
+table{width:100%;border-collapse:collapse}
+th{font-size:7.5pt;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-align:left;color:#fff;background:var(--ink);padding:2.4mm 3mm}
+td{border-bottom:.3mm solid var(--line);padding:2.4mm 3mm;vertical-align:top;background:#fff}
+th:first-child{border-top-left-radius:2mm}th:last-child{border-top-right-radius:2mm}
+
+/* COVER */
+.cover{background:var(--ink);color:var(--sand);padding:0}
+.cover .inner{position:absolute;left:20mm;right:20mm;top:26mm;bottom:22mm;display:flex;flex-direction:column}
+.cover .eyebrow{color:#b8c9bc}
+.cover h1{font-size:54pt;margin:8mm 0 6mm;color:var(--sand)}
+.cover h1 em{color:#e0a98d}
+.cover .sub{font-size:13pt;color:#cfd6d2;max-width:130mm;line-height:1.55}
+.cover .circles{position:absolute;right:-40mm;top:118mm;width:190mm;height:190mm}
+.cover .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:#b8c9bc;position:relative}
+.cover .foot .name{font-family:"Cormorant",serif;font-size:20pt;letter-spacing:0;text-transform:none;color:var(--sand)}
+.cover .msg{font-family:"Cormorant",serif;font-style:italic;font-size:16pt;text-transform:none;letter-spacing:0;line-height:1.3;color:#e0a98d;position:relative;max-width:90mm;margin-bottom:10mm}
+
+/* chain diagram */
+.chain{display:flex;align-items:stretch;gap:0;margin:5mm 0}
+.chain .st{flex:1;background:#fff;border-radius:3mm;padding:4mm 3.5mm;text-align:center}
+.chain .st b{display:block;font-family:"Cormorant",serif;font-size:14pt;font-weight:600;color:var(--ink)}
+.chain .st span{font-size:8pt;color:var(--ink2);line-height:1.4;display:block;margin-top:1mm}
+.chain .ar{width:7mm;display:flex;align-items:center;justify-content:center;color:var(--clay);font-size:14pt}
+
+/* states */
+.state{border-radius:4mm;padding:5mm 5.5mm}
+.state h3{font-size:17pt}
+.state .tag{font-size:7.5pt;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:2mm;display:block}
+.state ul{list-style:none;font-size:8.8pt}
+.state li{margin-bottom:1.2mm;padding-left:4mm;position:relative}
+.state li:before{content:"–";position:absolute;left:0}
+.st-green{background:var(--sage-l)}.st-green .tag{color:var(--sage)}
+.st-amber{background:var(--clay-l)}.st-amber .tag{color:var(--clay)}
+.st-blue{background:#e2e5ea}.st-blue .tag{color:#5c6a80}
+
+/* assessment */
+.quiz td{font-size:8.4pt;padding:1.25mm 3mm;line-height:1.4}
+.quiz td.sc{width:30mm;text-align:center;white-space:nowrap;color:var(--line);letter-spacing:.35em;font-size:9pt}
+.quiz tr.dom td{background:var(--sand2);font-size:7.5pt;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);padding:1.5mm 3mm}
+.quiz tr.dom td span{float:right;font-weight:500;letter-spacing:.05em;text-transform:none;color:var(--ink2)}
+.box{display:inline-block;width:5mm;height:5mm;border:.35mm solid var(--line);border-radius:1mm;vertical-align:middle;margin:0 .6mm}
+
+/* profiles */
+.prof{background:#fff;border-radius:4mm;padding:5mm 5.5mm;border-top:1.6mm solid var(--sage)}
+.prof:nth-child(2){border-top-color:var(--clay)}
+.prof:nth-child(3){border-top-color:#8a7a9e}
+.prof:nth-child(4){border-top-color:#5c6a80}
+.prof h3{font-size:16pt;margin-bottom:1mm}
+.prof .if{font-size:7.5pt;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-bottom:2mm}
+.prof p{font-size:8.8pt;margin-bottom:2mm}
+.prof .step{font-size:8.6pt;background:var(--sand);border-radius:2mm;padding:2mm 3mm}
+
+/* body map */
+.bm{display:grid;grid-template-columns:52mm 1fr;gap:7mm;align-items:start}
+.zones td{font-size:8.6pt;padding:1.9mm 3mm}
+.zones td:first-child{width:8mm;font-family:"Cormorant",serif;font-weight:600;font-size:13pt;color:var(--clay);text-align:center}
+.zones td.sc{width:20mm;text-align:center}
+
+/* tracker */
+.trk th,.trk td{font-size:7.6pt;padding:2mm 2mm}
+.trk td{height:17mm}
+.trk td:first-child{font-weight:600;width:13mm;background:var(--sand2)}
+
+/* tools */
+.tool{display:grid;grid-template-columns:16mm 1fr;gap:4mm;background:#fff;border-radius:4mm;padding:5mm 6mm;margin-bottom:4mm}
+.tool .why{font-size:8.4pt;color:var(--ink2);border-left:.6mm solid var(--sage);padding-left:3mm;margin-top:2mm}
+.tool ol{padding-left:4.5mm;font-size:9.2pt}
+.tool ol li{margin-bottom:1mm}
+
+/* method */
+.method{display:flex;gap:0;align-items:stretch;margin:4mm 0 6mm}
+.method .m{flex:1;padding:5mm 4mm;text-align:center;color:#fff;border-radius:3mm}
+.method .m b{display:block;font-family:"Cormorant",serif;font-size:16pt;font-weight:600}
+.method .m span{display:block;font-size:8pt;opacity:.9;line-height:1.4;margin-top:1mm}
+.method .ar{width:6mm;display:flex;align-items:center;justify-content:center;color:var(--clay);font-size:13pt}
+.cta{background:var(--ink);color:var(--sand);border-radius:5mm;padding:8mm 9mm;position:relative;overflow:hidden}
+.cta h3{font-size:22pt;color:var(--sand)}
+.cta h3 em{color:#e0a98d;font-weight:500}
+.cta p{color:#cfd6d2;font-size:9.6pt}
+.cta .kw{display:inline-block;margin-top:2mm;background:#e0a98d;color:var(--ink);font-weight:600;letter-spacing:.18em;padding:2.4mm 5mm;border-radius:10mm;font-size:9pt}
+</style>
+</head>
+<body>
+
+<!-- ============ 1. COVER ============ -->
+<section class="page cover">
+  <svg class="circles" viewBox="0 0 200 200" aria-hidden="true">
+    <g fill="none" stroke="#6f8a78" stroke-width=".5">
+      <circle cx="100" cy="100" r="96" opacity=".35"/>
+      <circle cx="100" cy="100" r="78" opacity=".5"/>
+      <circle cx="100" cy="100" r="60" opacity=".65"/>
+      <circle cx="100" cy="100" r="42" opacity=".8"/>
+    </g>
+    <circle cx="100" cy="100" r="24" fill="#b5765a" opacity=".9"/>
+  </svg>
+  <div class="inner">
+    <div class="eyebrow">A free guide · Mind · Body · Performance</div>
+    <h1>The Mind-Body<br>Awareness Guide<br><em>Understanding Your<br>Stress Patterns</em></h1>
+    <p class="sub">A doctor's practical, evidence-informed guide to noticing how stress shows up in your body, your mind and your work, and what to do about it.</p>
+    <div class="foot">
+      <div>
+        <p class="msg">“Understanding yourself is the foundation of improving yourself.”</p>
+        <div class="name">Dr. Azka</div>
+        <div>Psychosomatic &amp; Performance Coach · Speaker · UAE</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. WELCOME ============ -->
+<section class="page">
+  <div class="eyebrow">Welcome</div>
+  <h2>You look fine.<br><em>Your body may disagree.</em></h2>
+  <p class="lead">If you're reading this, you're probably doing well on paper. You're capable, reliable and usually the one holding things together. But somewhere underneath there's a tight chest, a mind that won't switch off at night, a jaw you only notice once it aches, or a feeling that you <em>should</em> be operating at a higher level than you are.</p>
+  <p class="lead">This guide won't ask you to think more positively or try harder. It asks you to <strong>notice</strong>. You can't change a pattern you can't see, and most high achievers have become very good at not seeing their own.</p>
+
+  <div class="quote">Performance is not just discipline, motivation or mindset. You are one integrated mind-body system.</div>
+
+  <h3>How to use this guide</h3>
+  <div class="grid3" style="margin-top:3mm">
+    <div class="card"><div class="num">01</div><h3 style="margin-top:2mm">Read</h3><p class="small">Parts 1–2 explain what's happening in your body under stress, in plain language. About 10 minutes.</p></div>
+    <div class="card"><div class="num">02</div><h3 style="margin-top:2mm">Assess</h3><p class="small">Take the Stress Pattern Check and fill in the Body Map to find your dominant stress profile.</p></div>
+    <div class="card"><div class="num">03</div><h3 style="margin-top:2mm">Observe</h3><p class="small">Use the Trigger Map and the 7-Day Tracker for one week, practising one regulation tool each day.</p></div>
+  </div>
+  <p class="small" style="margin-top:5mm">Print it, or fill it in on a tablet. Be honest: no one else needs to see your answers.</p>
+
+  <div class="note"><strong>Please read:</strong> This guide is educational and supports self-awareness. It is not a diagnosis, and coaching is not a replacement for medical or psychological treatment. If you experience panic attacks, severe anxiety or other clinical symptoms, please speak to a licensed professional. See page 11 for symptoms to have checked by a doctor first.</div>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>02</b></div>
+</section>
+
+<!-- ============ 3. PART 1 ============ -->
+<section class="page">
+  <div class="eyebrow">Part 1 · The mind-body connection</div>
+  <h2>Why your body <em>speaks first</em></h2>
+  <p class="lead">"Psychosomatic" is one of the most misunderstood words in health. It does <strong>not</strong> mean "it's all in your head" or "you're imagining it." It describes something very real: the mind (<em>psyche</em>) and the body (<em>soma</em>) constantly influence each other.</p>
+
+  <h3 style="margin-top:6mm">The stress chain, simplified</h3>
+  <div class="chain">
+    <div class="st"><b>Perception</b><span>Your brain reads a situation as a threat: a deadline, a difficult email, a conflict.</span></div>
+    <div class="ar">→</div>
+    <div class="st"><b>Nervous system</b><span>The sympathetic "accelerator" switches on. Heart rate and breathing speed up.</span></div>
+    <div class="ar">→</div>
+    <div class="st"><b>Hormones</b><span>Adrenaline and cortisol mobilise energy so you can act.</span></div>
+    <div class="ar">→</div>
+    <div class="st"><b>Body</b><span>Muscles tense, digestion slows, sleep lightens, focus narrows.</span></div>
+  </div>
+  <p>This system is brilliant for short bursts. The trouble starts when the alarm rarely switches off: back-to-back meetings, constant notifications, unresolved emotions, no real recovery. Your body keeps responding as if the threat is still in the room.</p>
+
+  <div class="grid2" style="margin-top:5mm">
+    <div class="card sage">
+      <h3>What's true</h3>
+      <ul class="clean small">
+        <li>Stress affects sleep, digestion, muscle tension, immunity and focus.</li>
+        <li>Body signals often show up <strong>before</strong> you consciously feel stressed.</li>
+        <li>Regulation skills can be learned, like any other performance skill.</li>
+      </ul>
+    </div>
+    <div class="card clay">
+      <h3>What's not</h3>
+      <ul class="clean small">
+        <li>Stress is <strong>not</strong> the sole cause of disease.</li>
+        <li>Regulating your nervous system does <strong>not</strong> guarantee you won't get ill.</li>
+        <li>New or worrying symptoms should never be put down to stress until a doctor has checked them.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="quote" style="font-size:16pt">Your body isn't working against you. It's sending you information. This guide teaches you to read it.</div>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>03</b></div>
+</section>
+
+<!-- ============ 4. PART 2 ============ -->
+<section class="page">
+  <div class="eyebrow">Part 2 · Your nervous system</div>
+  <h2>Three states, <em>one system</em></h2>
+  <p class="lead">At any moment your nervous system is roughly in one of three states. None of them is "bad", because each one exists to protect you. The goal isn't to stay calm forever. It's to <strong>notice which state you're in</strong> and move back to centre more easily.</p>
+
+  <div style="display:grid;gap:4mm;margin-top:5mm">
+    <div class="state st-green">
+      <span class="tag">State 1 · Regulated</span>
+      <h3>Calm, clear, connected</h3>
+      <div class="grid3"><ul><li>Steady breathing</li><li>Relaxed shoulders and jaw</li><li>Normal appetite and digestion</li></ul><ul><li>Clear thinking</li><li>Curious, not defensive</li><li>Can focus deeply</li></ul><ul><li>Responds instead of reacting</li><li>Can rest without guilt</li><li>Enjoys people</li></ul></div>
+    </div>
+    <div class="state st-amber">
+      <span class="tag">State 2 · High alert (fight or flight)</span>
+      <h3>Wired, tense, on edge</h3>
+      <div class="grid3"><ul><li>Racing heart, shallow breathing</li><li>Tight chest, clenched jaw</li><li>Stomach knots or rushing to the toilet</li></ul><ul><li>Racing thoughts, overthinking</li><li>Irritable, impatient</li><li>Everything feels urgent</li></ul><ul><li>Overworking, can't switch off</li><li>Snapping, then guilt</li><li>"Wired but tired" at night</li></ul></div>
+    </div>
+    <div class="state st-blue">
+      <span class="tag">State 3 · Shutdown (freeze)</span>
+      <h3>Flat, foggy, disconnected</h3>
+      <div class="grid3"><ul><li>Heavy, low energy</li><li>Exhausted even after sleep</li><li>Numb, or can't feel the body</li></ul><ul><li>Brain fog, rereading emails</li><li>Indifferent, "what's the point"</li><li>Difficulty deciding</li></ul><ul><li>Procrastinating, scrolling</li><li>Withdrawing from people</li><li>Going through the motions</li></ul></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:5mm">
+    <p style="margin:0"><strong>Notice:</strong> many high achievers swing between State 2 during the week and State 3 at the weekend or on holiday. That isn't laziness. It's a system that has been in high gear for too long.</p>
+  </div>
+  <p class="small" style="margin-top:3mm">Some people also default to <strong>fawning</strong> under pressure: people-pleasing, over-agreeing and avoiding conflict to stay safe. Note it if that sounds familiar.</p>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>04</b></div>
+</section>
+
+<!-- ============ 5. ASSESSMENT ============ -->
+<section class="page">
+  <div class="eyebrow">Part 3 · Self-assessment</div>
+  <h2 style="font-size:30pt;margin-bottom:3mm">The Stress Pattern <em>Check</em></h2>
+  <p class="small" style="margin-bottom:3mm">Think about the <strong>last four weeks</strong>. Score each statement: <strong>0</strong> never · <strong>1</strong> sometimes · <strong>2</strong> often · <strong>3</strong> almost always. Add up each section.</p>
+  <table class="quiz">
+    <tr class="dom"><td colspan="2">A · Body <span>Section total: ____ / 18</span></td></tr>
+    <tr><td>My shoulders, neck or jaw feel tight or sore.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>My stomach reacts to stress (knots, bloating, appetite changes).</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I feel tired but find it hard to fall or stay asleep.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I get tension headaches or a tight chest on busy days.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I only notice I'm stressed once my body is already hurting or exhausted.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I tend to get ill when I finally slow down or go on holiday.</td><td class="sc">0 1 2 3</td></tr>
+    <tr class="dom"><td colspan="2">B · Mind <span>Section total: ____ / 18</span></td></tr>
+    <tr><td>My mind keeps running, especially at night.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I replay conversations or decisions long after they're over.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I feel anxious even when nothing is actually wrong.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I second-guess decisions I used to make quickly.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>My inner critic is loud, whatever I achieve.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I worry about what could go wrong before it happens.</td><td class="sc">0 1 2 3</td></tr>
+    <tr class="dom"><td colspan="2">C · Emotions <span>Section total: ____ / 18</span></td></tr>
+    <tr><td>Small things tip me over more than they should.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I snap at people I care about, then feel guilty.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I push feelings aside because I don't have time for them.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I say yes to people and then resent it.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I feel lonely, even when I'm surrounded by people.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I find it hard to name what I'm feeling.</td><td class="sc">0 1 2 3</td></tr>
+    <tr class="dom"><td colspan="2">D · Performance <span>Section total: ____ / 18</span></td></tr>
+    <tr><td>I'm busy all day but don't get the important things done.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I start strong, then lose consistency.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>My body "betrays" me before big meetings or presentations.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>Resting makes me feel lazy or guilty.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I feel I've hit a ceiling that working harder isn't moving.</td><td class="sc">0 1 2 3</td></tr>
+    <tr><td>I worry I can't keep up this pace much longer.</td><td class="sc">0 1 2 3</td></tr>
+  </table>
+  <p class="small" style="margin-top:3mm"><strong>Grand total: ______ / 72</strong> &nbsp;·&nbsp; Your highest section: ____________</p>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>05</b></div>
+</section>
+
+<!-- ============ 6. RESULTS ============ -->
+<section class="page">
+  <div class="eyebrow">Part 3 · Your results</div>
+  <h2>What your scores <em>are telling you</em></h2>
+  <table style="margin-bottom:5mm">
+    <tr><th style="width:32mm">Grand total</th><th>What it may suggest</th></tr>
+    <tr><td><strong>0–18</strong></td><td>Your system is mostly coping well. Use this guide to stay ahead of stress and build performance from a solid base.</td></tr>
+    <tr><td><strong>19–36</strong></td><td>Noticeable strain. Your body and mind are working hard to keep up. A good time to build regulation habits before it escalates.</td></tr>
+    <tr><td><strong>37–54</strong></td><td>Significant, ongoing stress load. You're likely spending a lot of time in high alert or shutdown. Structured support could make a real difference.</td></tr>
+    <tr><td><strong>55–72</strong></td><td>Your system is under heavy load. Please prioritise support. If you have physical symptoms, low mood or panic, start by speaking to a doctor or licensed mental-health professional.</td></tr>
+  </table>
+  <p class="small" style="margin-bottom:4mm">These ranges are a reflection tool, not a clinical score or a diagnosis.</p>
+
+  <h3>Your dominant stress profile: <span style="font-weight:500;font-style:italic;color:var(--clay)">look at your highest section</span></h3>
+  <div class="grid2" style="margin-top:3mm">
+    <div class="prof">
+      <div class="if">Highest in A · Body</div>
+      <h3>The Silent Carrier</h3>
+      <p>You hold it together outwardly while your body absorbs the cost: tight jaw, gut, sleep. You often notice stress last, and through symptoms.</p>
+      <div class="step"><strong>First step:</strong> a 60-second body check-in three times a day (page 7).</div>
+    </div>
+    <div class="prof">
+      <div class="if">Highest in B · Mind</div>
+      <h3>The Overthinker</h3>
+      <p>Your brain tries to solve stress by analysing it, so it loops. Logic alone rarely switches it off, because the loop is driven by a body on high alert.</p>
+      <div class="step"><strong>First step:</strong> the physiological sigh before bed and before decisions (page 10).</div>
+    </div>
+    <div class="prof">
+      <div class="if">Highest in C · Emotions</div>
+      <h3>The Reactor</h3>
+      <p>Your emotions arrive fast and big, or get pushed down until they leak out. Often the past is louder than the present moment.</p>
+      <div class="step"><strong>First step:</strong> fill in one row of the Trigger Map every day (page 8).</div>
+    </div>
+    <div class="prof">
+      <div class="if">Highest in D · Performance</div>
+      <h3>The Pusher</h3>
+      <p>You run on discipline, adrenaline and coffee. It works until it doesn't. Your output is high, but so is the hidden cost.</p>
+      <div class="step"><strong>First step:</strong> schedule one 10-minute recovery block a day, like a meeting.</div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:4mm">Two sections close together? You likely have a blended pattern. That's common, and it's exactly why mind, body and performance work best when addressed together.</p>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>06</b></div>
+</section>
+
+<!-- ============ 7. BODY MAP ============ -->
+<section class="page">
+  <div class="eyebrow">Part 4 · Body awareness</div>
+  <h2>Where do <em>you</em> hold stress?</h2>
+  <p class="lead" style="margin-bottom:4mm">Close your eyes for 60 seconds. Scan slowly from the top of your head to your feet. Wherever you notice tension, heat, heaviness or restlessness, rate it from <strong>0</strong> (nothing) to <strong>3</strong> (strong). Repeat on a calm day and on a busy day, and compare.</p>
+  <div class="bm">
+    <svg viewBox="0 0 120 240" style="width:52mm" aria-label="Body outline with numbered zones">
+      <g fill="#fff" stroke="#c9bba6" stroke-width="1.1">
+        <circle cx="60" cy="24" r="16"/>
+        <path d="M53 39 h14 v9 h-14z"/>
+        <path d="M30 52 Q60 44 90 52 Q96 54 97 62 L101 118 Q102 124 97 125 Q92 126 91 120 L86 72 L84 128 Q84 134 82 140 L84 226 Q84 232 77 232 Q71 232 70 226 L62 150 L58 150 L50 226 Q49 232 43 232 Q36 232 36 226 L38 140 Q36 134 36 128 L34 72 L29 120 Q28 126 23 125 Q18 124 19 118 L23 62 Q24 54 30 52z"/>
+      </g>
+      <g font-family="Cormorant, serif" font-weight="600" font-size="9" text-anchor="middle">
+        <g fill="#b5765a"><circle cx="60" cy="16" r="5.5"/><circle cx="60" cy="33" r="5.5"/><circle cx="36" cy="58" r="5.5"/><circle cx="84" cy="58" r="5.5"/><circle cx="60" cy="68" r="5.5"/><circle cx="60" cy="98" r="5.5"/><circle cx="60" cy="122" r="5.5"/><circle cx="96" cy="112" r="5.5"/><circle cx="44" cy="190" r="5.5"/></g>
+        <g fill="#fff"><text x="60" y="19">1</text><text x="60" y="36">2</text><text x="36" y="61">3</text><text x="84" y="61">3</text><text x="60" y="71">4</text><text x="60" y="101">5</text><text x="60" y="125">6</text><text x="96" y="115">7</text><text x="44" y="193">8</text></g>
+      </g>
+    </svg>
+    <div>
+      <table class="zones">
+        <tr><th></th><th>Zone</th><th style="text-align:center">Calm day</th><th style="text-align:center">Busy day</th></tr>
+        <tr><td>1</td><td>Head and forehead: pressure, headaches</td><td class="sc">___</td><td class="sc">___</td></tr>
+        <tr><td>2</td><td>Jaw and throat: clenching, tightness, lump</td><td class="sc">___</td><td class="sc">___</td></tr>
+        <tr><td>3</td><td>Neck and shoulders: raised, stiff, sore</td><td class="sc">___</td><td class="sc">___</td></tr>
+        <tr><td>4</td><td>Chest: tight, shallow breathing, pounding</td><td class="sc">___</td><td class="sc">___</td></tr>
+        <tr><td>5</td><td>Stomach and gut: knots, nausea, bloating</td><td class="sc">___</td><td class="sc">___</td></tr>
+        <tr><td>6</td><td>Lower back and pelvis: ache, bracing</td><td class="sc">___</td><td class="sc">___</td></tr>
+        <tr><td>7</td><td>Hands: restless, cold, clenched</td><td class="sc">___</td><td class="sc">___</td></tr>
+        <tr><td>8</td><td>Legs and feet: restless, heavy, jittery</td><td class="sc">___</td><td class="sc">___</td></tr>
+      </table>
+      <div class="card sage" style="margin-top:5mm">
+        <p class="small" style="margin:0 0 2mm"><strong>My body's first warning sign is:</strong></p>
+        <div class="lines"><div></div></div>
+        <p class="small" style="margin:4mm 0 2mm"><strong>It usually appears when:</strong></p>
+        <div class="lines"><div></div></div>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:5mm">Learning to feel your own body from the inside is called <strong>interoception</strong>. Many high achievers have quietly switched it off in order to keep going. The good news: it's a skill, and it comes back with practice.</p>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>07</b></div>
+</section>
+
+<!-- ============ 8. TRIGGER MAP ============ -->
+<section class="page">
+  <div class="eyebrow">Part 5 · Patterns</div>
+  <h2>Map your <em>triggers</em></h2>
+  <p class="lead" style="margin-bottom:5mm">One email can ruin a whole day. That's not weakness: it's a chain that happens in seconds. Slowing it down on paper is how you start to interrupt it.</p>
+  <div class="chain" style="margin:0 0 5mm">
+    <div class="st"><b>Trigger</b><span>What happened? (facts only)</span></div><div class="ar">→</div>
+    <div class="st"><b>Body</b><span>What did I feel, and where?</span></div><div class="ar">→</div>
+    <div class="st"><b>Story</b><span>What did I tell myself it meant?</span></div><div class="ar">→</div>
+    <div class="st"><b>Reaction</b><span>What did I do or want to do?</span></div>
+  </div>
+  <table>
+    <tr><th>Trigger</th><th>Body</th><th>Story</th><th>Reaction</th></tr>
+    <tr style="font-style:italic;color:var(--ink2)"><td class="small">Client email at 10pm: "We need to talk tomorrow."</td><td class="small">Chest tightened, stomach dropped, heart racing</td><td class="small">"I've messed up. They're leaving."</td><td class="small">Couldn't sleep; drafted three replies; short with my partner</td></tr>
+    <tr><td style="height:21mm"></td><td></td><td></td><td></td></tr>
+    <tr><td style="height:21mm"></td><td></td><td></td><td></td></tr>
+    <tr><td style="height:21mm"></td><td></td><td></td><td></td></tr>
+    <tr><td style="height:21mm"></td><td></td><td></td><td></td></tr>
+    <tr><td style="height:21mm"></td><td></td><td></td><td></td></tr>
+  </table>
+  <div class="card clay" style="margin-top:5mm">
+    <p style="margin:0"><strong>After a week, ask:</strong> Which stories repeat? Which body signal arrives first? Is the reaction about today, or does it feel older than today? <em>Same pattern, different people</em> is usually the clue.</p>
+  </div>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>08</b></div>
+</section>
+
+<!-- ============ 9. TRACKER ============ -->
+<section class="page">
+  <div class="eyebrow">Part 6 · Observe</div>
+  <h2>Your 7-day <em>awareness tracker</em></h2>
+  <p class="lead" style="margin-bottom:5mm">Two minutes each evening. You're not trying to fix anything this week, just to collect data on yourself, the way a doctor would before making any decisions.</p>
+  <table class="trk">
+    <tr><th>Day</th><th>Stress<br>(0–10)</th><th>Sleep<br>(0–10)</th><th>Main body signal</th><th>Main trigger</th><th>Tool I used</th><th>What helped?</th></tr>
+    <tr><td>Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <div class="grid2" style="margin-top:6mm">
+    <div class="card"><p class="small" style="margin:0 0 2mm"><strong>My highest-stress day was ______ because:</strong></p><div class="lines"><div></div><div></div></div></div>
+    <div class="card"><p class="small" style="margin:0 0 2mm"><strong>The thing that helped most was:</strong></p><div class="lines"><div></div><div></div></div></div>
+  </div>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>09</b></div>
+</section>
+
+<!-- ============ 10. TOOLS ============ -->
+<section class="page">
+  <div class="eyebrow">Part 7 · Regulate</div>
+  <h2>Three tools, <em>under two minutes</em></h2>
+  <p class="lead" style="margin-bottom:5mm">You can't think your way out of a body on high alert. Start with the body, and the mind follows. Each tool below can be done at your desk, in the car or before you walk into a boardroom.</p>
+
+  <div class="tool">
+    <div class="num">01</div>
+    <div>
+      <h3>The physiological sigh <span class="small" style="font-family:Inter;font-weight:400">· 30 seconds</span></h3>
+      <ol><li>Inhale through your nose.</li><li>Without exhaling, take a second short inhale on top to fully expand your lungs.</li><li>Exhale slowly and completely through your mouth, longer than the inhale.</li><li>Repeat 2–3 times.</li></ol>
+      <p class="why"><strong>Why it works:</strong> a long exhale engages the parasympathetic "brake" and slows your heart rate. Studies suggest exhale-focused breathing can reduce stress quickly. Best for: before meetings, talks, difficult conversations, or bed.</p>
+    </div>
+  </div>
+  <div class="tool">
+    <div class="num">02</div>
+    <div>
+      <h3>5-4-3-2-1 grounding <span class="small" style="font-family:Inter;font-weight:400">· 60–90 seconds</span></h3>
+      <ol><li>Name <strong>5</strong> things you can see, <strong>4</strong> you can feel (feet on the floor, chair at your back), <strong>3</strong> you can hear, <strong>2</strong> you can smell, and <strong>1</strong> you can taste.</li><li>Go slowly, and say each one silently in your head.</li></ol>
+      <p class="why"><strong>Why it works:</strong> it moves your attention out of future-focused worry and into present sensory information, which tells your nervous system that right now, you are safe. Best for: overwhelm, racing thoughts, spirals.</p>
+    </div>
+  </div>
+  <div class="tool">
+    <div class="num">03</div>
+    <div>
+      <h3>Name it to tame it <span class="small" style="font-family:Inter;font-weight:400">· 60 seconds</span></h3>
+      <ol><li>Pause. Place one hand on your chest or stomach.</li><li>Silently finish: <em>"Right now I'm feeling ______, and I notice it in my ______."</em></li><li>Be specific. "Frustrated and a bit embarrassed" beats "stressed."</li></ol>
+      <p class="why"><strong>Why it works:</strong> research on "affect labelling" shows that putting feelings into words can reduce emotional intensity. Naming an emotion, rather than suppressing it, helps you respond instead of react. Best for: triggers, before replying to that email.</p>
+    </div>
+  </div>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>10</b></div>
+</section>
+
+<!-- ============ 11. SAFETY ============ -->
+<section class="page">
+  <div class="eyebrow">A doctor's note</div>
+  <h2>When it's <em>not</em> just stress</h2>
+  <p class="lead">As a doctor, this is the page I care most about. Stress can cause real physical symptoms, but stress should be the <strong>last</strong> explanation, not the first. Please see a doctor before assuming any of the following are stress-related:</p>
+  <div class="grid2" style="margin:5mm 0">
+    <div class="card">
+      <h3>Seek urgent care for</h3>
+      <ul class="clean small">
+        <li>Chest pain or pressure, especially spreading to the arm, jaw or back</li>
+        <li>Sudden shortness of breath or fainting</li>
+        <li>Sudden severe headache, weakness, numbness or difficulty speaking</li>
+        <li>Thoughts of harming yourself or ending your life</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Book a check-up for</h3>
+      <ul class="clean small">
+        <li>Unexplained weight loss or ongoing changes in appetite</li>
+        <li>Persistent fatigue, palpitations or dizziness</li>
+        <li>Ongoing digestive changes, or blood in stool or urine</li>
+        <li>Low mood, hopelessness or anxiety lasting more than two weeks</li>
+        <li>Panic attacks, or symptoms that disrupt daily life</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card sage">
+    <h3>Coaching, therapy or medicine?</h3>
+    <p class="small" style="margin:0"><strong>Doctors</strong> rule out and treat physical and psychiatric conditions. <strong>Therapists and psychologists</strong> treat mental-health conditions and work through deeper emotional history. <strong>Coaching</strong> works with people who are medically well, or already supported clinically, to build awareness, regulation skills and performance. They can work side by side. A good coach will tell you honestly when you need something else first.</p>
+  </div>
+  <p class="small" style="margin-top:5mm">In the UAE, call <strong>998</strong> for an ambulance or <strong>999</strong> for police in an emergency.</p>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>11</b></div>
+</section>
+
+<!-- ============ 12. NEXT STEP ============ -->
+<section class="page">
+  <div class="eyebrow">Reflection &amp; next step</div>
+  <h2>From awareness <em>to change</em></h2>
+  <div class="card" style="margin-bottom:5mm">
+    <p class="small" style="margin:0 0 1mm"><strong>The pattern I noticed most this week:</strong></p><div class="lines"><div></div></div>
+    <p class="small" style="margin:3mm 0 1mm"><strong>What it's costing me (health, sleep, work, relationships):</strong></p><div class="lines"><div></div></div>
+    <p class="small" style="margin:3mm 0 1mm"><strong>If nothing changes in six months, I'll feel:</strong></p><div class="lines"><div></div></div>
+  </div>
+  <p>Awareness is the first step, and you've just taken it. Lasting change usually needs structure: understanding <em>why</em> your patterns formed, retraining how your nervous system responds, then building performance on top of a regulated base. That is the integrated approach I use with every client:</p>
+  <div class="method">
+    <div class="m" style="background:var(--sage)"><b>Psychosomatics</b><span>Understand what your body and emotions are telling you</span></div>
+    <div class="ar">→</div>
+    <div class="m" style="background:var(--clay)"><b>Regulation</b><span>Retrain your nervous system to return to calm, faster</span></div>
+    <div class="ar">→</div>
+    <div class="m" style="background:var(--ink)"><b>Performance</b><span>Think clearly, decide confidently and lead without burning out</span></div>
+  </div>
+  <div class="cta">
+    <h3>Ready to go <em>further?</em></h3>
+    <p>If your results resonated and you want to feel better, live better and perform better, let's talk. A discovery call is a private, no-pressure conversation to understand where you are and whether my 1:1 coaching is the right fit. If it isn't, I'll tell you, and point you to what is.</p>
+    <span class="kw">DM “READY” ON INSTAGRAM</span>
+  </div>
+  <div class="run"><span>The Mind-Body Awareness Guide</span><b>12</b></div>
+</section>
+
+<!-- ============ 13. ABOUT ============ -->
+<section class="page cover">
+  <svg class="circles" viewBox="0 0 200 200" aria-hidden="true" style="top:-60mm;right:-60mm">
+    <g fill="none" stroke="#6f8a78" stroke-width=".5"><circle cx="100" cy="100" r="96" opacity=".3"/><circle cx="100" cy="100" r="78" opacity=".45"/><circle cx="100" cy="100" r="60" opacity=".6"/></g>
+  </svg>
+  <div class="inner" style="top:80mm">
+    <div class="eyebrow">About the author</div>
+    <h1 style="font-size:40pt;margin:5mm 0 6mm">Dr. Azka</h1>
+    <p class="sub" style="max-width:150mm">Medical Doctor turned Psychosomatic &amp; Performance-Based Coach and Speaker, based in the UAE. Dr. Azka brings together three fields usually treated separately: <strong style="color:var(--sand)">psychosomatics, nervous system regulation and human performance</strong>.</p>
+    <p class="sub" style="max-width:150mm;margin-top:4mm">Combining medical training with NLP certifications (American Board), CPD accreditation (UK) and Timeline Therapy, Dr. Azka works 1:1 with founders, executives and ambitious professionals, especially women, who look successful on the outside but feel anxious, overwhelmed or stuck on the inside. Dr. Azka also speaks to organisations, universities and leadership teams on stress, resilience and performance.</p>
+    <div class="foot" style="display:block">
+      <p class="msg" style="max-width:none">“Understanding yourself is the foundation of improving yourself.”</p>
+      <p style="font-size:7pt;letter-spacing:.04em;text-transform:none;color:#97a5a0;line-height:1.5;max-width:160mm">This guide is for educational purposes only and does not constitute medical advice, diagnosis or treatment. Coaching is not a replacement for medical or psychological treatment. If you experience panic attacks, severe anxiety or other clinical symptoms, please speak to a licensed professional. © 2026 Dr. Azka. All rights reserved.</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
